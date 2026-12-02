@@ -1,5 +1,5 @@
 
-<img src="https://raw.githubusercontent.com/rxfuz/rxfuz/main/.github/assets/d3a8e8880e76819d559a222bd308e0bd_720w-Picwand-ezgif.com-optimize (1).gif.gif" alt="gif1" width="1000">
+<img src="https://raw.githubusercontent.com/rxfuz/rxfuz/main/.github/assets/d3a8e8880e76819d559a222bd308e0bd_720w-Picwand-ezgif.com-optimize (1).gif" alt="gif1" width="1000">
 <!--
 <div align="center">
 # Hi <a href="https://github.com/rufusxxxx" target="_blank"><img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExejhsZHI2eGdwZXhtZnF4dzNibDJ6bGFoc2VnNmhsbm9vbjd5MzhzaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/INRGgE03zcXeQLZIfM/giphy.gif" width="35"></a>
